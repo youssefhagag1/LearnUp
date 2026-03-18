@@ -23,10 +23,10 @@ const register = asyncWrapper(async (req, res , next) => {
       return next(error)
     }
   }
-  // if(userRole === ADMIN){
-  //   const error = new AppError("Invalid role", 400, FAIL);
-  //   return next(error)
-  // }
+  if(userRole === ADMIN){
+    const error = new AppError("Invalid role", 400, FAIL);
+    return next(error)
+  }
 
 
 
