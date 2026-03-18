@@ -1,0 +1,11 @@
+.blogs .more{
+        padding: 12px 65px;
+        border: 1px solid  color-mix(in srgb, var(--maincolor), transparent 85%);
+        color: var(--maincolor);
+        background-color: color-mix(in srgb, var(--maincolor), transparent 85%);
+        transition: var(--maintime);
+}
+.blogs .more:hover{
+        color: #fff;
+        background-color: var(--maincolor);
+}

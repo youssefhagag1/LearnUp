@@ -1,0 +1,12 @@
+.card{
+    padding:  20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    span{
+        color: var(--darkcolor);
+        display: block;
+        font-size: 56px;
+    }
+}

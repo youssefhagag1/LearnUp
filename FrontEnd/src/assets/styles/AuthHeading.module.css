@@ -1,0 +1,18 @@
+.auth img{
+    width: 60px;
+    margin-bottom: 20px;
+}
+.auth div{
+    color: var(--headingcolor);
+    font-family: var(--primaryfont);
+    h2{
+        font-weight: 600;
+        line-height: 36px;
+        font-size: 26px;
+    }
+    h4{
+        font-weight: 600;
+        line-height: 30px;
+        font-size: 24px;
+    }
+}

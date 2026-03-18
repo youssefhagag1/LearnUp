@@ -1,0 +1,11 @@
+
+.chapters .empty{
+    height: 100vh
+}
+
+.chapters .empty svg{
+    font-size: 72px;
+}
+.chapters .empty button{
+    background-color: var(--maincolor);
+}

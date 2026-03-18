@@ -1,0 +1,5 @@
+.trendingCol >div{
+    position: sticky;
+    top: 105px;
+    left: 0;
+}

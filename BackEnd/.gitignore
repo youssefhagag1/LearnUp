@@ -1,0 +1,19 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies and logs
+node_modules/
+logs/
+*.log
+
+# Runtime temp files
+*.pid
+*.seed
+*.pid.lock
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+!uploads/default.png

@@ -1,0 +1,112 @@
+:root {
+    --maincolor: #0068D9;
+    --backupcolor: #0496FF;
+    --graycolor: #edf1fb;
+    --navcolor: #00305c;
+    --darkcolor: #13293D;
+    --lightcolor: #f1f4f9;
+    --headingcolor: #003384;
+    --bodycolor: #334155;
+    --mutedcolor: #768ea7;
+    --greencolor: #4caf84;
+    --redcolor: #e44614;
+    --featuredtag: #e23c1f;
+    --new: #e23c1f;
+    --primaryfont: "Outfit", sans-serif;
+    --formborder: #dee2e6;
+    --formbg: #edf1fb;
+    --form-color: #3b515a;
+    --inversecolor: #00305c;
+    --footerbg: #13293D;
+    --footercolor: #536775;
+    --bordercolor : #e6ebf5;
+    --maintime:0.3s;
+    --sectionpadding:60px 0;
+    --space : 60px
+    ;
+    --chat-bg: #f7faff;
+    --chat-panel: #ffffff;
+    --chat-border: #dce6f4;
+    --chat-text: #1f3148;
+    --chat-muted: #6f8298;
+    --chat-my-bubble: #e8f2ff;
+    --chat-other-bubble: #eef3f8;
+    --chat-accent: #0e6fd8;
+    --chat-accent-strong: #0a58ac;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--primaryfont);
+}
+a{
+    text-decoration: none !important;
+}
+.spinner{
+    width: 100%;
+    height: calc(100vh  - 75px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navOffcanvasHeader .btn-close {
+    background-color: color-mix(in srgb, var(--maincolor), transparent 80%);
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    filter: invert(35%) sepia(90%) saturate(3000%) hue-rotate(200deg) brightness(90%) contrast(100%);
+}
+.navOffcanvasHeader .btn-close:focus {
+    box-shadow: none;
+}
+
+.brandsSwiper .swiper-slide{
+    text-align: center;
+}
+.form-check-input{
+    border-radius: 10px !important;
+}
+.form-check-input:checked {
+    background-color: var(--maincolor) !important;
+}
+
+.form-select:focus , .form-control:focus , .form-check-input:focus{
+    box-shadow: none !important;
+    border-color : var(--bs-border-color) !important;
+}
+.btn-close:focus{
+    box-shadow: none !important;
+}
+
+body::-webkit-scrollbar{
+  width: 15px;
+}
+ .offcanvas-body::-webkit-scrollbar {
+  width: 10px;
+}
+
+body::-webkit-scrollbar-track ,  .offcanvas-body::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+body::-webkit-scrollbar-thumb , .offcanvas-body::-webkit-scrollbar-thumb {
+  background: var(--maincolor);
+}
+
+.accordion-button:not(.collapsed){
+    border-bottom: 1px solid #eee !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+.accordion-button:focus{
+    box-shadow: none !important;
+}
+div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm){
+    background-color: var(--maincolor) !important;
+}
+
+/* .table>:not(caption)>*>*{
+    background-color: transparent !important;
+} */
+

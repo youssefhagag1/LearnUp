@@ -1,0 +1,26 @@
+.hearStudents{
+    margin-top: var(--space);
+    padding: var(--sectionpadding);
+    background-color: var(--lightcolor);
+}
+.hearStudents .slide > p:first-of-type{
+    color: var(--darkcolor);
+}
+.hearStudents .slide > p:last-of-type{
+    color: color-mix(in srgb,#00305c,transparent 30%);
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+.hearStudents .slide div:last-child {
+    background-color: var(--lightcolor);
+} 
+.hearStudents img{
+    width: 60px;
+}
+.slide > div > div + span{
+    background-color: var(--greencolor);
+    font-size: 12px;
+}
+.slide div div p{
+    font-size: 12px;
+}

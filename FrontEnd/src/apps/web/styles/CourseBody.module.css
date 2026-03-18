@@ -1,0 +1,27 @@
+.courseBody{
+    background-color: var(--lightcolor);
+    padding: var(--sectionpadding);
+}
+.instructorCard{
+    position: sticky;
+    top: 100px;
+    max-height: 100vh;
+}
+.nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 5px;
+    margin-bottom: 30px;
+    justify-content: center;
+    a{
+        padding: .8rem 1.5rem;
+        background-color: #fff;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        text-transform: capitalize;
+        border-radius: .25rem;
+        margin-right: .5rem;
+    }
+}
+

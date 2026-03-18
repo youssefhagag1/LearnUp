@@ -1,0 +1,143 @@
+.student{
+display: flex;
+justify-content: center;
+margin-top: 10px;
+margin-bottom: 10px;
+padding: 10px;
+}
+.student > div{
+border: 1px solid var(--bordercolor);
+border-radius: 4px;
+background-color: var(--graycolor);
+padding: 30px;
+width: 600px;
+max-width: 100%;
+}
+.student > div > div img{
+width: 80px;
+border-radius: 5px;
+}
+.student > div > div h3{
+    color: var(--headingcolor);
+    font-size: 18px;
+}
+.student > div > div span{
+    font-size: 14px;
+}
+.student h5{
+    font-size: 18px;
+}
+.courses{
+    overflow: auto;
+}
+.courses::-webkit-scrollbar {
+  height: 12px;
+}
+
+.courses::-webkit-scrollbar-track {
+  background: var(--bordercolor); 
+}
+
+.courses::-webkit-scrollbar-thumb {
+  background-color: var(--mutedcolor); 
+}
+
+
+
+.table tr:last-child{
+border-bottom: 1px solid var(--bordercolor);
+}
+.table  img{
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+.table  tr:first-of-type td{
+    font-weight: 600;
+    background-color: var(--greencolor);
+    color: #fff;
+}
+.table tr td{
+    text-transform: capitalize;
+    padding: 10px;
+    text-align: center;
+    text-wrap:nowrap
+}
+.table tr:nth-child(odd){
+    background-color: var(--lightcolor);
+}
+.table tr:first-child{
+    background-color: var(--graycolor);
+    color: #fff;
+}
+
+.table tr:first-child {
+color: var(--darkcolor);
+}
+.table tr td svg{
+    font-size: 24px;
+}
+
+.skeletonAvatar{
+width:80px;
+height:80px;
+border-radius:5px;
+background: var(--darkcolor);
+animation:skeleton 1.2s infinite linear alternate;
+}
+
+.skeletonTitle{
+width:180px;
+height:18px;
+margin-bottom:6px;
+background:var(--darkcolor);
+animation:skeleton 1.2s infinite linear alternate;
+}
+
+.skeletonText{
+width:120px;
+height:14px;
+background:var(--darkcolor);
+animation:skeleton 1.2s infinite linear alternate;
+}
+
+.skeletonHeading{
+width:120px;
+height:18px;
+margin-bottom:10px;
+background:var(--darkcolor);
+animation:skeleton 1.2s infinite linear alternate;
+}
+
+.skeletonParagraph{
+width:100%;
+height:14px;
+margin-bottom:8px;
+background:var(--darkcolor);
+animation:skeleton 1.2s infinite linear alternate;
+}
+
+.skeletonLine{
+width:70%;
+height:14px;
+margin-bottom:8px;
+background:var(--darkcolor);
+animation:skeleton 1.2s infinite linear alternate;
+}
+
+.skeletonTable{
+width:100%;
+height:40px;
+margin-bottom:6px;
+background:var(--darkcolor);
+animation:skeleton 1.2s infinite linear alternate;
+}
+
+@keyframes skeleton{
+0%{
+opacity:0.5;
+}
+100%{
+opacity:1;
+}
+}

@@ -1,0 +1,80 @@
+.description{
+    color: var(--bodycolor);
+    font-size: 14px;
+}
+.title {
+    color: var(--inversecolor);
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: var(--primaryfont) "Outfit", sans-serif;
+    transition: var(--maintime);
+    font-size: 19px;
+}
+.title:hover {
+    color: var(--maincolor);
+}
+.info img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.info div{
+    line-height: 1.2;
+}
+.info span:first-child{
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--headingcolor);
+    font-family: var(--primaryfont);
+}
+.info span:last-child , .info + p{
+    font-size: 12px;
+    color : color-mix(in srgb, #00305c, transparent 30%);
+}
+.actions{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(200% , -50%);
+    transition: var(--maintime);
+    background-color: #000000c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.actions.active{
+transform: translate(-50% , -50%);
+}
+.actions button{
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+    width: 100%;
+    border: none;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-transform: capitalize;
+    font-size: 24px;
+
+}
+.actions button:first-child{
+    border-bottom: 1.5px solid var(--bordercolor);
+    padding-bottom: 15px;
+    color: var(--maincolor);
+}
+.actions button:last-child{
+    padding-top: 15px;
+    color: var(--redcolor);
+}
+
+
+.addAndUpdate input{
+width: 100%;
+display: block;
+}

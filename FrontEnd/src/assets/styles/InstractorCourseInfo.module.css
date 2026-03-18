@@ -1,0 +1,64 @@
+.InstractorCourseInfo img{
+    width: 60px;
+    border-radius: 50%;
+}
+.InstractorCourseInfo > div:first-child{
+    border-bottom: 1px solid #e6ebf5;
+}
+.info h4{
+    font-size: 18;
+    margin-bottom: 0;
+    line-height: 1.4;
+    color: var(--headingcolor);
+}
+.info p {
+    font-size: 14px;
+    color: color-mix(in srgb, var(--inversecolor), transparent 30%)
+}
+.price span:first-child{
+margin-bottom: 10px;
+display: block;
+background-color: var();
+background-color: color-mix(in srgb, var(--redcolor), transparent 90%);
+color: var(--redcolor);
+font-weight: 400px;
+padding: 8px 14px;
+font-size: 13px;
+width: fit-content;
+border-radius: 28px;
+}
+.price span:last-child{
+    font-size: 30px;
+    font-weight: 600;
+    font-family: var(--primaryfont);
+    text-transform: capitalize;
+    color: var(--headingcolor);
+}
+.features span{
+    color: var(--headingcolor);
+    font-weight: 600;
+}
+.features li svg{
+color: var(--greencolor);
+}
+.btns button{
+    transition: var(--maintime);
+}
+.btns button:first-child{
+    background-color: transparent;
+    color: var(--maincolor);
+    border:2px solid var(--maincolor);
+}
+.btns button:first-child:hover{
+    background-color: var(--maincolor);
+    color: #fff;
+}
+.btns button:last-child{
+    color: #fff;
+    background-color: var(--maincolor);
+    border:1px solid var(--maincolor);
+}
+.btns button:last-child:hover{
+    background-color:var(--backupcolor) ;
+    border:1px solid var(--backupcolor);
+}

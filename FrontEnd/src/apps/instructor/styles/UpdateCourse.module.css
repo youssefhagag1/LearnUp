@@ -1,0 +1,36 @@
+.course {
+    background-color: var(--graycolor);
+    padding: 20px;
+    
+}
+.course h4{
+    color: var(--darkcolor);
+    margin-bottom: 24px;
+}
+
+.course form > div:not(:last-of-type){
+   display: flex;
+   align-items: center;
+   flex-wrap: wrap;
+   gap: 15px;
+   width: 100%;
+   margin-bottom: 24px;
+}
+
+.create{
+    border: none;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 4px;
+    background-color: var(--darkcolor);
+    width: 200px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.create div{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}

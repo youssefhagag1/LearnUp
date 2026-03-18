@@ -1,0 +1,9 @@
+.heading{
+    margin-bottom: 1rem;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+    font-family: var(--primaryfont);
+    color: var(--headingcolor);
+    text-transform: capitalize;
+}

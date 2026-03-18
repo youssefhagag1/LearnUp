@@ -1,0 +1,99 @@
+.profiledetails{
+    display: block;
+    border: 1px solid var(--bordercolor);
+    border-radius: 8px 8px 0 0;
+    width: 100%;
+    color: var(--headingcolor);
+    font-weight: 600;
+}
+.info{
+    border: 1px solid var(--bordercolor);
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+}
+.info > div:first-child {
+    border-bottom: 1px solid var(--bordercolor);
+}
+.avatar{
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+}
+.info h4{
+    color: var(--headingcolor);
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: var(--primaryfont);
+    font-size: 18px;
+}
+.info .hint{
+    color: 
+ color-mix(in srgb, rgb(0, 48, 92) 60%, transparent) ;
+}
+.btns{
+    display: flex;
+    gap: 10px;
+}
+.btns button{
+    font-size: 12px;
+    padding: 6px 8px;
+    text-transform: capitalize;
+    transition: var(--maintime);
+    border-radius: 4px;
+    border: 1px solid;
+}
+.btns button:first-child{
+    color: var(--greencolor);
+    background: color-mix(in srgb, var(--greencolor), transparent 85%);
+    border-color: color-mix(in srgb, var(--greencolor), transparent 85%);   
+}
+.btns button:first-child:hover{
+    color: rgb(255, 255, 255);
+    background: var(--greencolor);
+    border-color: var(--greencolor);
+}
+.btns button:last-child{
+    color: var(--redcolor);
+    background: color-mix(in srgb, var(--redcolor), transparent 85%);
+    border-color: color-mix(in srgb, var(--redcolor), transparent 85%);
+}
+.btns button:last-child:hover{
+    color: rgb(255, 255, 255);
+    background: var(--redcolor);
+    border-color: var(--redcolor);
+}
+.info form > div{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+@media (max-width : 767px){
+    .info form > div{
+        flex-wrap: wrap;
+    }
+}
+.info form > div div{
+    flex-basis: 100%;
+}
+.info form  label{
+    display: block;
+    text-transform: capitalize;
+}
+.info form  input , .info form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--formborder);
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+.info form  input::placeholder , .info form textarea::placeholder{
+text-transform: capitalize;
+transition: var(--maintime);
+}
+.info form  input:focus::placeholder , .info form textarea:focus::placeholder{
+opacity: 0;
+}
+.info form  input:focus , .info form textarea:focus {
+    outline: none;
+}

@@ -1,0 +1,42 @@
+.blogCard div img{
+    width: 40px;
+}
+.tutorial{
+    color: var(--greencolor);
+    font-size: 14px;
+    background-color: color-mix(in srgb, var(--greencolor), transparent 90%);
+    padding: 5px 10px;
+    margin-bottom: 15px;
+    width: fit-content;
+    border-radius: 5px;
+    display: block;
+}
+.title{
+    font-size: 18px !important;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--inversecolor) !important;
+    line-height: 1.8 !important;
+    transition: var(--maintime);
+}
+.title:hover{
+    color: var(--maincolor) !important;
+}
+.desc{
+    font-size: 15px !important;
+}
+.authorInfo{
+    h6{
+        color: var(--headingcolor);
+        font-weight: 600;
+    }
+    p{
+        font-size: 12px;
+        color : color-mix(in srgb, #00305c, transparent 30%);
+    }
+    span{
+        font-size: 12px;
+        text-transform: capitalize;
+        color: color-mix(in srgb, #00305c, transparent 40%);
+    }
+}

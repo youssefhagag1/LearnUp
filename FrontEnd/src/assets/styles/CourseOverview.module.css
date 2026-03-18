@@ -1,0 +1,9 @@
+.overview{
+    background-color: #fff;
+}
+.overview p{
+    line-height: 1.8;
+    color: var(--bodycolor);
+    font-size: 15px;
+    font-weight: 400;
+}

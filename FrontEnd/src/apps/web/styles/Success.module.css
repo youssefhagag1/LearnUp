@@ -1,0 +1,13 @@
+.success >div{
+    width: 100%;
+    height: calc(100vh - 74px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--inversecolor);
+}
+.success > div div{
+    border: 1px solid var(--graycolor);
+    width: 500px;
+    height: 300px;
+}

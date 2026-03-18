@@ -1,0 +1,33 @@
+footer{
+    background-color: var(--footerbg);
+}
+footer > div:first-child{
+    padding-top:var(--space)  ;
+    padding-bottom:var(--space) ;
+}
+.phone , .email{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.phone span:first-child , .email span:first-child{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    color: var(--maincolor);
+    border:1px solid currentColor;
+}
+.address , .phone span:last-child , .email span:last-child , .ul li a{
+    color : #fffc;
+}
+
+.ul{
+    list-style: none;
+    padding-left: 0;
+    display: flex ;
+    flex-direction: column;
+    gap: 10px;
+}
+footer a{
+    cursor: pointer;
+}

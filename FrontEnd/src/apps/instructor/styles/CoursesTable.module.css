@@ -1,0 +1,57 @@
+.empty{
+    height: calc(100vh - 385px);
+}
+
+.courses > div:last-child{
+    overflow: auto;
+}
+.courses > div:last-child::-webkit-scrollbar {
+  height: 12px;
+}
+
+.courses > div:last-child::-webkit-scrollbar-track {
+  background: var(--bordercolor); 
+}
+
+.courses > div:last-child::-webkit-scrollbar-thumb {
+  background-color: var(--mutedcolor); 
+}
+
+.courses table tr:last-child{
+border-bottom: 1px solid var(--bordercolor);
+}
+.courses table  img{
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+.courses table  tr:first-of-type td{
+    font-weight: 600;
+}
+.courses table tr td{
+    text-transform: capitalize;
+    padding: 10px;
+    text-align: center;
+}
+.courses table tr:nth-child(odd){
+    background-color: var(--lightcolor);
+}
+.courses table tr:first-child{
+    background-color: var(--graycolor);
+    color: #fff;
+}
+
+.courses table tr:first-child {
+color: var(--darkcolor);
+}
+.courses table tr td svg{
+    font-size: 24px;
+}
+.add{
+    background-color: var(--maincolor);
+    transition: var(--maintime);
+}
+.add:hover{
+    background-color: var(--backupcolor);
+}
+

@@ -1,0 +1,71 @@
+.navigatorSide{
+   transform: translateY(-120px);
+   position: sticky;
+   top: 222px;
+   max-height: calc(100vh - 120px);
+}
+.navigatorSide >div {
+    width: 95%;
+    padding: 20px;
+    height: 100%;
+}
+.info{
+    text-align: center;
+    border-bottom: 1px solid var(--bordercolor);
+}
+.info img{
+    width: 120px;
+    border: 3px solid var(--bordercolor);
+}
+.info h5{
+    color: var(--headingcolor);
+    font-weight: 500;
+    text-transform: capitalize;
+    font-family: var(--primaryfont);
+    font-size: 18px;
+}
+.chooeses{
+    position: relative;
+    height: 385px;
+}
+.chooeses a{
+    padding: 12px 0 12px 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--darkcolor);
+    cursor: pointer;
+    transition: var(--maintime);
+    border-radius: 4px;
+    
+    text-decoration: none;
+    color: var(--darkcolor);
+}
+
+.chooeses .logout{
+    padding: 12px 0 12px 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    cursor: pointer;
+    gap: 10px;
+    position: absolute;
+    bottom: 0;
+    text-transform: capitalize;
+    color: var(--redcolor);
+    background: color-mix(in srgb, var(--redcolor), transparent 85%);
+    border-color: color-mix(in srgb, var(--redcolor), transparent 85%);
+    width: 100%;
+}
+.menu{
+    width: 100%;
+    border: 2px solid var(--darkcolor);
+    background-color: transparent;
+    color: var(--darkcolor);
+    transition: var(--maintime);
+}
+.menu:hover{
+    color: #fff;
+    background-color: var(--darkcolor);
+}

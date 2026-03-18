@@ -1,0 +1,46 @@
+.students{
+    overflow: auto;
+}
+.students::-webkit-scrollbar {
+  height: 12px;
+}
+
+.students::-webkit-scrollbar-track {
+  background: var(--bordercolor); 
+}
+
+.students::-webkit-scrollbar-thumb {
+  background-color: var(--mutedcolor); 
+}
+
+.students table tr:last-child{
+border-bottom: 1px solid var(--bordercolor);
+}
+.students table  img{
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+.students table  tr:first-of-type td{
+    font-weight: 600;
+}
+.students table tr td{
+    padding: 10px;
+    text-transform: capitalize;
+    text-align: center;
+    text-wrap: nowrap;
+}
+.students table tr:nth-child(odd){
+    background-color: var(--lightcolor);
+}
+.students table tr:first-child{
+    background-color: var(--graycolor);
+    color: #fff;
+}
+
+.students table tr:first-child {
+color: var(--darkcolor);
+}
+.students table tr td svg{
+    font-size: 24px;
+}

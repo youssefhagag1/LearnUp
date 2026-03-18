@@ -1,0 +1,30 @@
+.ourInstructors{
+    margin-top: var(--space) ;
+    padding: var(--sectionpadding) ;
+    background-color: var(--lightcolor);
+}
+.swiper{
+    margin-top: var(--space);
+}
+.slide{
+    text-align: center;
+    background-color: #fff;
+    padding-top: var(--space);
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+}
+.slide img{
+    width: 100px;
+}
+.slide h6{
+    font-weight: 600;
+    color: var(--headingcolor);
+}
+.slide p {
+     color: color-mix(in srgb,#00305c,transparent 40%);
+
+}
+.slide div div span:last-child{
+    color: color-mix(in srgb,#00305c,transparent 40%);
+    font-size: 14px;
+}

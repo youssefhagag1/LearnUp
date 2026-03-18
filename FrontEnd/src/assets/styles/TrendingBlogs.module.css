@@ -1,0 +1,41 @@
+.trendingBlogs{
+    border: 1px solid var(--bordercolor);
+    padding: 25px;
+}
+.trendingBlogs h4{
+    color: var(--headingcolor);
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: var(--primaryfont);
+    font-size: 26px;
+    line-height: 30px;
+    margin-bottom: 25px;
+}
+.trendingBlogs li:not(:last-child){
+    margin-bottom: 18px;
+}
+.trendingBlogs img{
+    width: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+.trendingBlogs a{
+    overflow: hidden;
+    letter-spacing: 0;
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 22px;
+    color: var(--inversecolor);
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+.trendingBlogs a:hover{
+    color: var(--maincolor);
+}
+
+.trendingBlogs div div{
+    color: #6e7c90;
+    font-size: 14px;
+}

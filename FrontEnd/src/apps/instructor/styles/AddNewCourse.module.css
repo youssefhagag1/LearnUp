@@ -1,0 +1,56 @@
+.addCourse {
+    background-color: var(--lightcolor);
+    padding: 28px 10px;
+    border-left: 1px solid var(--bordercolor);
+}
+.addCourse h4{
+    color: var(--darkcolor);
+    margin-bottom: 24px;
+}
+.addCourse form > div:not(:last-of-type){
+   display: flex;
+   align-items: center;
+   flex-wrap: wrap;
+   gap: 15px;
+   width: 100%;
+   margin-bottom: 24px;
+   
+}
+.addCourse form svg{
+    background-color:#fff;
+    color: var(--darkcolor);
+    font-size: 16px;
+    border-radius: 50%;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+@media(max-width : 767px){
+    .addCourse form > div:nth-child(4) textarea:not(:last-of-type),
+    .addCourse form > div:nth-child(5) textarea:not(:last-of-type),
+    .addCourse form > div:nth-child(6) textarea:not(:last-of-type){
+        width: 100%;
+        flex: auto;
+    }
+
+}
+
+.create{
+    border: none;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 4px;
+    background-color: var(--darkcolor);
+    width: 200px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.create div{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}

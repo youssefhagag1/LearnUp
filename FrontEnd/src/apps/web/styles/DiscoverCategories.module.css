@@ -1,0 +1,44 @@
+.discoverCategories{
+    padding: var(--sectionpadding) 0;
+}
+.category{
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: var(--maintime);
+}
+.category:hover{
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, .075);;
+}
+.categories div:nth-child(n) .category{
+    background-color: #00adb61a;
+    h5{
+        color: #00adb6;
+    }
+}
+.categories div:nth-child(3n) .category{
+    background-color: #f107501a;
+    h5{
+        color: #ec5098;
+    }
+}
+.categories div:nth-child(2n) .category{
+    background-color: #f7b3201a;
+    h5{
+        color:#f7b320 ;
+    }
+}
+.categories div:nth-child(4n) .category{
+    background-color: #b95ffd1a;
+    h5{
+        color:#b95ffd ;
+    }
+}
+
+.category img{
+    width: 80px;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 50%;
+}
+

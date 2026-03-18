@@ -1,0 +1,25 @@
+.table thead{
+    font-weight: 600;
+    font-size: 17px;
+}
+.table thead td{
+    color: var(--inversecolor) !important;
+
+}
+.table td{
+    text-transform: capitalize;
+    vertical-align: middle ;
+    text-align: center;
+    padding: 20px !important;
+}
+
+.table img{
+width: 40px;
+height: 40px;
+border-radius: 4px;
+object-fit: cover;
+}
+
+.empty{
+  height: 350px;
+}

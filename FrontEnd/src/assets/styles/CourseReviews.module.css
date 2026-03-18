@@ -1,0 +1,39 @@
+.reviews{
+    margin-top: 30px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+}
+.reviews h4{
+    margin-bottom: 50px;
+}
+.reviews > div:not(:last-child){
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid var(--bordercolor);
+}
+.submitReviwe div label{
+    font-size: 15px;
+    font-weight: 500;
+    display: block;
+    color: var(--inversecolor);
+}
+.submitReviwe div textarea , .ratings{
+    background-color: var(--lightcolor);
+    border: 1px solid var(--formborder);
+    font-size: 15px;
+}
+
+.submitReviwe div textarea:focus{
+    outline: none;
+}
+.ratings{
+
+    padding:15px 30px;
+}
+.ratings img{
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    opacity: 0.6;
+}

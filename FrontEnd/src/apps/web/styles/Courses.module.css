@@ -1,0 +1,69 @@
+
+.mobileFilterBtn {
+    width: 100%;
+    border: 1px solid var(--bordercolor) !important;
+    background-color: #fff !important;
+    color: var(--darkcolor) !important;
+    border-radius: 12px !important;
+    font-weight: 600;
+    padding: 10px 14px !important;
+    transition: var(--maintime);
+}
+
+.mobileFilterBtn:hover {
+    border-color: var(--maincolor) !important;
+    color: var(--maincolor) !important;
+    background-color: rgba(0, 104, 217, 0.06) !important;
+}
+
+.offcanvasPanel {
+    width: min(92vw, 360px) !important;
+}
+.pagenation button{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--bordercolor);
+    color: var(--maincolor);
+}
+
+.pagenation button.active{
+    background-color: var(--maincolor);
+    border-color: var(--maincolor);
+    color: #fff;
+}
+
+.courseSkeleton {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.skeletonPoster {
+    display: block;
+    height: 190px;
+    margin: 0;
+    background-color: var(--graycolor);
+}
+
+.skeletonFill {
+    height: 100%;
+}
+
+.emptyState {
+    min-height: 360px;
+    border: 1px dashed var(--bordercolor);
+    border-radius: 18px;
+    background: linear-gradient(180deg, #ffffff 0%, var(--graycolor) 100%);
+    padding: 24px;
+}
+
+.emptyIcon {
+    font-size: 62px;
+    color: var(--maincolor);
+    margin-bottom: 12px;
+    opacity: 0.9;
+}

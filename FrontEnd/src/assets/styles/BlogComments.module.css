@@ -1,0 +1,94 @@
+.comments{
+    border: 1px solid var(--bordercolor);
+    padding: 25px;
+}
+.comments h3{
+    color: var(--headingcolor);
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: var(--primaryfont);
+    font-size: 26px;
+    line-height: 30px;
+    margin: 0px 0px 35px;
+}
+
+.comment img{
+width: 50px;
+height: 50px;
+border-radius: 50%;
+}
+
+.comment h6{
+    color: var(--headingcolor);
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: var(--primaryfont);
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 0px;
+}
+
+.comment .date{
+    color: var(--maincolor);
+    text-transform: uppercase;
+    font-size: 10px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    font-weight: 500;
+    margin: 7px 0px 0px;
+}
+
+.comment .description{
+    margin-top: 20px;
+    text-transform: capitalize;
+}
+
+
+.addComment textarea{
+    font-size: 15px;
+    box-shadow: none;
+    background-clip: initial;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--formborder);
+    border-radius: 5px;
+}
+
+.addComment textarea:focus{
+    outline: none;
+}
+
+.maniupulate{
+background-color: transparent;
+border: none;
+font-size: 18px;
+}
+
+.maniupulateActions{
+    position: absolute;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    align-items: center;
+    gap: 15px;
+}
+.maniupulateActions button{
+    background-color: transparent;
+    border: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    width: 80px;
+}
+.maniupulateActions button span{
+    display: block;
+    margin-left: 20px;
+}
+.maniupulateActions button:first-child{
+    color: var(--maincolor);
+}
+.maniupulateActions button:last-child{
+    color: var(--redcolor);
+}

@@ -1,0 +1,58 @@
+.contact {
+    border: 1px solid var(--formborder);
+}
+.contact h6{
+    border-bottom: 1px solid var(--formborder);
+}
+.contact h6 , .contact .info label{
+    color: var(--inversecolor);
+}
+.contact .info{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    label{
+        margin-bottom: 5px;
+    }
+    input , textarea{
+        border: 1px solid var(--formborder);
+        padding: 10px;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+    input:focus ,  textarea:focus{
+        outline: none;
+    }
+}
+
+.contact button{
+    background-color: var(--maincolor);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    transition: var(--maintime);
+    width: 150px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    span{
+        display: block;
+        font-size: 14px;
+    }
+}
+
+.contact button:hover{
+    background-color: var(--backupcolor);
+}
+.contactInfo {
+    border: 1px solid var(--bordercolor);
+}
+.contactInfo h5{
+    color: var(--inversecolor);
+    margin-bottom: 15px;
+}
+
+.contactInfo div div:not(:last-child){
+    margin-bottom: 25px;
+}

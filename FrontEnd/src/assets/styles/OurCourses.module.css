@@ -1,0 +1,31 @@
+.ourCourses{
+    padding: var(--sectionpadding);
+    background-color: var(--lightcolor);
+}
+.ourTitle{
+    padding-bottom: 30px;
+}
+.categories{
+    overflow-x: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 40px;
+    background-color: var(--lightcolor);
+    font-size: 14px;
+    padding: 18px 24px;
+    border-radius: 5px;
+    color : color-mix(in srgb, var(--inversecolor), transparent 10%);
+}
+
+.categories span{
+    padding: 8px;
+    transition: var(--maintime);
+    cursor: pointer;
+}
+.categories .active {
+    border-radius: 5px;
+    color: var(--maincolor);
+    background-color: color-mix(in srgb, var(--maincolor), transparent 90%);;
+}
+

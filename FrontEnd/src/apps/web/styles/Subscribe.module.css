@@ -1,0 +1,51 @@
+.subscribe{
+    padding: var(--sectionpadding);
+    background-color: var(--maincolor);
+    position: relative;
+    z-index: 2;
+}
+.subscribe::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/subscribe-bg.png);
+    background-size: cover;
+    background-position: left;
+    opacity: 0.9;
+    z-index: -1;
+}
+.subscribe form{
+    width: 100%;
+    max-width: 600px; 
+    position: relative;
+}
+
+.subscribe form input{
+    width: inherit; 
+    padding: 24px 140px 24px 40px;
+    color: var(--darkcolor);
+}
+
+.subscribe form input:focus{
+    outline: none;
+}
+.subscribe form input::placeholder {
+    transition: var(--maintime);
+}
+.subscribe form input:focus::placeholder {
+    opacity: 0;
+}
+.subscribe form button{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 15px 30px;
+    color: #fff;
+    background-color: var(--darkcolor);
+    width: 145px;
+    height: 55px;
+}

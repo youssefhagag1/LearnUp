@@ -1,0 +1,14 @@
+.instructor{
+    display: flex;
+}
+
+.instructor > div:last-child{
+    overflow: hidden;
+    width: calc(100% - 240px );
+}
+
+@media(max-width : 991px){
+    .instructor > div:last-child{
+        width: calc(100% - 40px  );
+    }
+}

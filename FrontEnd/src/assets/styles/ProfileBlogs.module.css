@@ -1,0 +1,11 @@
+.selections{
+    display: flex;
+    gap: 15px;
+    color: var(--maincolor);
+    border-bottom: 1px solid var(--maincolor);
+}
+.selections a{
+    transition: var(--maintime) ;
+    text-decoration: none;
+    padding: 10px;
+}

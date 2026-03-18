@@ -1,0 +1,25 @@
+# LearnUp monorepo ignore rules
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/dist-ssr/
+**/coverage/
+
+# Logs
+**/logs/
+**/*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,26 @@
+.contactInfo{
+    margin-bottom: 15px;
+}
+.contactInfo span{
+    display: flex;
+    min-width: 50px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    background-color:  color-mix(in srgb, var(--maincolor), transparent 94%) !important;
+    svg{
+        color: var(--maincolor);
+    }
+}
+.contactInfo h6{
+    color: var(--headingcolor);
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: var(--primaryfont) "Outfit", sans-serif;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.contactInfo a , .contactInfo p{
+    color : color-mix(in srgb, #00305c, transparent 40%) !important;
+    font-size: 14px;
+}

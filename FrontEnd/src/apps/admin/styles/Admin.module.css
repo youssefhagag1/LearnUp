@@ -1,0 +1,14 @@
+.admin{
+    display: flex;
+}
+
+.admin > div:last-child{
+    overflow: hidden;
+    width: calc(100% - 240px );
+}
+
+@media(max-width : 991px){
+    .admin > div:last-child{
+        width: calc(100% - 40px  );
+    }
+}

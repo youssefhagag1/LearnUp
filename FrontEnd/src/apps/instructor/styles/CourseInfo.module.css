@@ -1,0 +1,28 @@
+.courseInfo .mainInfo{
+background-color: var(--maincolor);
+height: 160px;
+}
+.courseInfo .tabs{
+    background-color: var(--graycolor);
+    padding: var(--sectionpadding);
+    min-height: calc(100vh - 294px);
+}
+.nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 5px;
+    margin-bottom: 30px;
+    justify-content: center;
+    a{
+        width: 115px;
+        text-align: center;
+        padding: .8rem 1.5rem;
+        background-color: #fff;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        text-transform: capitalize;
+        border-radius: .25rem;
+        margin-right: .5rem;
+    }
+}

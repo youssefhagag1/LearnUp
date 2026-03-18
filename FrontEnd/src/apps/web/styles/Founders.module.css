@@ -1,0 +1,10 @@
+.foundersSection {
+    padding: var(--sectionpadding);
+}
+.swiper {
+    margin-top: 60px ;
+}
+
+.swiper img {
+    max-width: 130px;
+}

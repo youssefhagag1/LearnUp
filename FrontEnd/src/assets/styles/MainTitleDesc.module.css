@@ -1,0 +1,6 @@
+.desc{
+   color : color-mix(in srgb, var(--inversecolor), transparent 30%);
+}
+.light{
+   color: #b0cff1;
+}

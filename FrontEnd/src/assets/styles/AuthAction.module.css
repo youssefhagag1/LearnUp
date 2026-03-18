@@ -1,0 +1,9 @@
+.btn{
+    background-color: var(--maincolor);
+    color: #fff;
+    height: 45px;
+    transition: var(--maintime);
+}
+.btn:hover{
+    background-color: var(--backupcolor);
+}

@@ -1,0 +1,121 @@
+.heroSection {
+    padding: var(--sectionpadding);
+    height: calc(100vh - 82.5px);
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #dee2e6;
+}
+@media(max-width:992px){
+    .heroSection {
+        height: auto;
+    }
+}
+.heroText , .heroImage {
+    flex: 1;
+}
+.heroText div:first-child{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--lightcolor);
+    padding: 8px 16px;
+    border-radius: 50px;
+    max-width: fit-content;
+}
+.heroText div:first-child span{
+    font-size: 14px;
+    color: #fff;
+    background-color: var(--greencolor);
+    font-weight: 500;
+}
+.heroText p{
+    max-width: 95%;
+}
+.heroText p:first-child{
+    font-size: 48px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+.heroText div:nth-child(2)  p:last-child{
+    font-size: 18px;
+    color: var(--darkcolor);
+    line-height: 1.6;
+}
+
+.heroFeatures{
+ list-style: none;
+ padding-left: 0;
+ line-height: 1.8;
+}
+
+.heroImage{
+    position: relative;
+}
+.programInfo{
+position: absolute;
+top: 50px;
+}
+.programInfo div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 24px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 8px;
+    width: fit-content;
+    animation: 1.5s linear moveLeftRight infinite;
+}
+.programInfo div:first-child svg{
+    color: var(--greencolor);
+}
+.programInfo div:last-child svg{
+    color: var(--redcolor);
+}
+@media (max-width:768px){
+    .programInfo{
+        top: 20px;
+    }
+    .programInfo div{
+        padding: 8px 16px;
+        gap: 8px;
+        font-size: 14px;
+    }
+}
+.studentInfo{
+    position: absolute;
+    right: 30px;
+    bottom: 50px;
+    background-color: #fff;
+    animation: 1.5s ease-in-out fadeUp infinite;
+}
+@media (max-width:768px){
+    .studentInfo{
+        right: 5px;
+        bottom: -10px;
+        font-size: 14px;
+    }
+}
+.studentInfo div{
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    padding-left: 20px;
+    img{
+        width: 40px;
+        height: 40px;
+        border: 4px solid #fff;
+        margin-left: -20px;
+    }
+}
+@keyframes moveLeftRight {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(20px); }
+    100% { transform: translateX(0); }
+}
+@keyframes fadeUp {
+    0% { transform: translateY(0);}
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0);  }
+}

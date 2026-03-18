@@ -1,0 +1,4 @@
+.card{
+    height: 160px;
+    border: 1px solid var(--bordercolor);
+}

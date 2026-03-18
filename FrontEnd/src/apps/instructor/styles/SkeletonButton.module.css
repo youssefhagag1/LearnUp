@@ -1,0 +1,10 @@
+.skeletonBtn{
+    background-color: var(--maincolor);
+    width: 160px;
+    height: 35px;
+    border-radius: 4px;
+    border: none;
+}
+.skeletonBtn.light{
+    background-color: var(--graycolor);
+}

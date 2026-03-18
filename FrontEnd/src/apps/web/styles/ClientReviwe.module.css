@@ -1,0 +1,43 @@
+.reviwe{
+    display: flex;
+    align-items: start;
+    gap: 30px;
+    padding: 0 20px;
+}
+.reviwe img{
+    width: 80px;
+}
+@media(max-width : 576px){
+    .reviwe{
+        display: block  ;
+    }
+    .reviwe img{
+        width: 60px;
+        margin-bottom: 30px;
+    }
+}
+.reviwe a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: -5px;
+    display: block;
+    color: var(--headingcolor);
+    text-transform: capitalize;
+    font-family: var(--primaryfont);
+    transition: var(--maintime);
+}
+.reviwe a:hover{
+    color: var(--maincolor);
+}
+.rate{
+    margin-top: 5px;
+}
+.date{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: color-mix(in srgb, var(--inversecolor), transparent 40%);
+}

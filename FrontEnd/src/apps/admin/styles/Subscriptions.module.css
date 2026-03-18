@@ -1,0 +1,17 @@
+.nav{
+    margin: 30px 15px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px ;
+}
+.nav div:last-child a{
+        padding: .8rem 1.5rem;
+        background-color: var(--graycolor);
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        text-transform: capitalize;
+        border-radius: .25rem;
+        margin-right: .5rem;
+}

@@ -1,0 +1,48 @@
+.addNewChapter{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.addNewChapter > div{
+    width: 500px;
+    max-width: 100%;
+    background-color: var(--lightcolor);
+    padding: 30px;
+    border-radius: 5px;
+    border: 1px solid var(--bordercolor);
+}
+.addNewChapter form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+.addNewChapter form label{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.addNewChapter form input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid var(--bordercolor);
+}
+.addNewChapter form input:focus{
+    outline: none;
+}
+
+.addNewChapter form button{
+    padding: 10px 20px;
+    background-color: var(--maincolor);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.error{
+    color: red !important;
+    margin-bottom: 0;
+}

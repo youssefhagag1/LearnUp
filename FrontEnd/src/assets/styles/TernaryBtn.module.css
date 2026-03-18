@@ -1,0 +1,10 @@
+.ternaryBtn{
+    background-color: var(--lightcolor);
+    color: var(--darkcolor);
+    font-size: 14px;
+    transition: var(--maintime);
+}
+.ternaryBtn:hover{
+    background-color: var(--darkcolor);
+    color: #fff;
+}

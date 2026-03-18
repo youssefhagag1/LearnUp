@@ -1,0 +1,31 @@
+.whyLearnUp{
+    padding: var(--sectionpadding);
+}
+
+.whyLearnUp h6{
+    font-size: 48px;
+    font-weight: 400;
+}
+@media(max-width: 768px){
+    .whyLearnUp h6{
+        font-size: 32px;
+    }
+}
+.whyLearnUp p{
+       color: color-mix(in srgb, rgb(0, 48, 92) 60%, transparent)
+}
+
+.whyLearnUpImage{
+    width: 1200px;
+}
+
+.whyLearnUp a{
+    background-color: var(--maincolor);
+    width: fit-content;
+    transition: var(--maintime);
+    padding: 10px 45px;
+}
+
+.whyLearnUp a:hover{
+   opacity: 0.9;
+}

@@ -1,0 +1,264 @@
+.helpSupportPage {
+	padding: 20px;
+	background: linear-gradient(160deg, var(--chat-bg) 0%, #eef6ff 100%);
+	border: 1px solid var(--chat-border);
+}
+
+.chatPanel {
+	border: 1px solid var(--chat-border);
+	border-radius: 4px;
+	background: var(--chat-panel);
+	height: min(72vh, 760px);
+	display: flex;
+	flex-direction: column;
+}
+
+.messages {
+	flex: 1;
+	padding: 18px;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	scrollbar-width: thin;
+	scrollbar-color: var(--chat-accent) #eaf1fb;
+}
+
+.messages::-webkit-scrollbar {
+	width: 10px;
+}
+
+.messages::-webkit-scrollbar-track {
+	background: #eaf1fb;
+	border-radius: 999px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+	background: linear-gradient(180deg, var(--chat-accent) 0%, var(--chat-accent-strong) 100%);
+	border-radius: 999px;
+	border: 2px solid #eaf1fb;
+}
+
+.messages::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(180deg, var(--chat-accent-strong) 0%, #08468a 100%);
+}
+
+.myMsg,
+.otherMsg {
+	display: flex;
+	align-items: flex-end;
+	gap: 8px;
+	width: 100%;
+}
+
+.myMsg {
+	justify-content: flex-end;
+	margin-left: auto;
+}
+
+.otherMsg {
+	justify-content: flex-start;
+	margin-right: auto;
+}
+
+.myMsg p,
+.otherMsg p {
+	margin: 0;
+	max-width: min(76%, 580px);
+	border: 1px solid var(--chat-border);
+	border-radius: 4px;
+	padding: 5px 12px;
+	line-height: 1.45;
+	color: var(--chat-text);
+    overflow-wrap: anywhere;
+}
+
+.myMsg p {
+	background-color: var(--chat-my-bubble);
+	border-color: #caddfb;
+}
+
+.otherMsg p {
+	background-color: var(--chat-other-bubble);
+}
+
+.myMsg img,
+.otherMsg img {
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	border: 2px solid #dfe9f6;
+	object-fit: cover;
+}
+
+.inputBar {
+	border-top: 1px solid var(--chat-border);
+	padding: 12px;
+	display: flex;
+	gap: 10px;
+}
+
+.messageInput {
+	flex: 1;
+	border: 1px solid var(--chat-border);
+	border-radius: 4px;
+	padding: 10px 12px;
+	color: var(--chat-text);
+	background-color: #fff;
+}
+
+.messageInput::placeholder {
+	color: var(--chat-muted);
+}
+
+.messageInput:focus {
+	outline: none;
+	border-color: var(--chat-accent);
+}
+
+.sendButton {
+	min-width: 120px;
+	border: 1px solid var(--chat-accent);
+	border-radius: 4px;
+	background-color: var(--chat-accent);
+	color: #fff;
+	font-weight: 600;
+	padding: 10px 16px;
+	transition: background-color var(--maintime), border-color var(--maintime);
+}
+.sendButton:hover {
+	background-color: var(--chat-accent-strong);
+	border-color: var(--chat-accent-strong);
+}
+
+@media (max-width: 1200px) {
+	.helpSupportPage {
+		padding: 16px;
+	}
+
+	.chatPanel {
+		height: 68vh;
+	}
+
+	.messages {
+		padding: 14px;
+	}
+}
+
+@media (max-width: 992px) {
+	.helpSupportPage {
+		padding: 12px;
+		border-radius: 6px;
+	}
+
+	.chatPanel {
+		height: 64vh;
+	}
+
+	.myMsg p,
+	.otherMsg p {
+		max-width: 86%;
+	}
+
+	.inputBar {
+		padding: 10px;
+		gap: 8px;
+	}
+
+	.sendButton {
+		min-width: 100px;
+		padding: 10px 12px;
+	}
+}
+
+@media (max-width: 768px) {
+	.helpSupportPage {
+		padding: 10px;
+		border: 0;
+		background: transparent;
+	}
+
+	.chatPanel {
+		height: calc(100vh - 170px);
+		min-height: 420px;
+		border-radius: 0;
+	}
+
+	.myMsg p,
+	.otherMsg p {
+		max-width: 90%;
+		padding: 8px 10px;
+		font-size: 14px;
+	}
+
+	.myMsg img,
+	.otherMsg img {
+		width: 26px;
+		height: 26px;
+	}
+
+	.inputBar {
+		padding: 8px;
+	}
+
+	.messageInput {
+		padding: 9px 10px;
+		font-size: 14px;
+	}
+
+	.sendButton {
+		min-width: 88px;
+		padding: 9px 12px;
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 480px) {
+	.helpSupportPage {
+		padding: 0;
+	}
+
+	.chatPanel {
+		height: calc(100vh - 140px);
+		min-height: 360px;
+		border-left: 0;
+		border-right: 0;
+	}
+
+	.messages {
+		padding: 10px 8px;
+		gap: 8px;
+		scrollbar-width: auto;
+	}
+
+	.messages::-webkit-scrollbar {
+		width: 7px;
+	}
+
+	.myMsg,
+	.otherMsg {
+		gap: 6px;
+	}
+
+	.myMsg p,
+	.otherMsg p {
+		max-width: 92%;
+		border-radius: 3px;
+	}
+
+	.inputBar {
+		flex-wrap: wrap;
+		padding: 8px;
+		gap: 6px;
+	}
+
+	.messageInput {
+		width: 100%;
+		flex: 0 0 100%;
+	}
+
+	.sendButton {
+		width: 100%;
+		min-width: 100%;
+	}
+}

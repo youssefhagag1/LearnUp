@@ -1,0 +1,54 @@
+.chapterForm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.chapterForm > div{
+    width: 500px;
+    min-height: 245px;
+    max-width: 100%;
+    background-color: var(--lightcolor);
+    padding: 30px;
+    border-radius: 5px;
+    border: 1px solid var(--bordercolor);
+}
+.chapterForm.fullWidth{
+    padding: 0;
+}
+.chapterForm.fullWidth > div{
+    width: 100%;
+}
+.chapterForm form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+.chapterForm form label{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.chapterForm form input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid var(--bordercolor);
+}
+.chapterForm form input:focus{
+    outline: none;
+}
+
+.chapterForm form button{
+    padding: 10px 20px;
+    background-color: var(--maincolor);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.error{
+    color: red !important;
+    margin-bottom: 0;
+}

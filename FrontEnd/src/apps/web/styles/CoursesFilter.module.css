@@ -1,0 +1,72 @@
+.coursesFilter {
+	background: #fff;
+	border: 1px solid var(--bordercolor);
+	border-radius: 16px;
+	padding: 24px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	position: sticky;
+	top: 90px;
+}
+
+.section {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding-bottom: 20px;
+	border-bottom: 1px solid var(--bordercolor);
+}
+
+.section:last-child {
+	padding-bottom: 0;
+	border-bottom: none;
+}
+
+.searchInput {
+	border: 1px solid var(--bordercolor) !important;
+	border-radius: 10px !important;
+	background-color: var(--graycolor) !important;
+	color: var(--bodycolor) !important;
+	font-size: 14px;
+	padding: 9px 14px !important;
+	transition: var(--maintime);
+}
+
+.searchInput:focus {
+	border-color: var(--maincolor) !important;
+	box-shadow: 0 0 0 3px rgba(0, 104, 217, 0.12) !important;
+	background-color: #fff !important;
+}
+
+.optionGroup {
+	padding: 2px 0;
+}
+
+.option {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 12px;
+	border-radius: 10px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	font-size: 14px;
+	color: var(--bodycolor);
+	font-weight: 500;
+	transition: var(--maintime);
+	user-select: none;
+	margin: 0;
+}
+
+.option:hover {
+	background-color: var(--graycolor);
+	border-color: var(--bordercolor);
+}
+
+.optionActive {
+	background-color: rgba(0, 104, 217, 0.08);
+	border-color: var(--maincolor) !important;
+	color: var(--maincolor);
+	font-weight: 600;
+}

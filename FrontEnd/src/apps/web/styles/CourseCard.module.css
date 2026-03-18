@@ -1,0 +1,33 @@
+.courseCard{
+    cursor: pointer;
+}
+
+.courseBody p{
+    color: var(--inversecolor);
+    transition: var(--maintime);
+    cursor: pointer;
+}
+.courseBody p:hover{
+    color: var(--maincolor);
+}
+.numRate{
+    font-size: 12px;
+}
+.author img{
+    width: 30px;
+    height: 30px;
+}
+.author span{
+    font-size: 14px;
+}
+.link{
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    text-decoration: none !important;
+    color: var(--maincolor);
+    transition: var(--maintime);
+}
+.link:hover{
+    color: var(--backupcolor);
+}

@@ -1,0 +1,118 @@
+.navLarge {
+    position: fixed;
+    min-height: 100vh;
+    background-color: var(--lightcolor);
+    width: 200px;
+    border-left: 1px solid var(--bordercolor);
+    border-right: 1px solid var(--bordercolor);
+    top: 0;
+    
+}
+.navLarge h3{
+    padding: 20px 10px;
+    height: 76px;
+}
+.nav{
+    display: flex;
+    flex-direction: column;
+}
+.nav >a {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    margin: 10px 10px 0;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.childs{
+    width: calc(100% - 200px);
+    transform: translateX(200px);
+}
+@media(max-width : 767px){
+    .childs{
+    width: 100%;
+    transform: translateX(0);
+}
+}
+.offcanvas > div{
+    background-color: var(--lightcolor) !important;
+}
+.offcanvas .offcanvasBtn{
+    position: fixed ;
+    right: 0 ;
+    top: 0 ;
+    z-index: 1 ;
+    border-radius: 0 ;
+    background-color: var(--maincolor);
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 40px 0 0 40px;
+}
+
+.accordion {
+  width: 100%;
+  padding: 10px;
+}
+
+.accordion :global(.accordion-item) {
+  background: transparent !important;
+  border: none !important;
+}
+
+.accordion :global(.accordion-button) {
+  background: transparent !important;
+  color: #000 !important;              
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+    transition: 0.3s linear;
+
+}
+
+.accordion :global(.accordion-button:not(.collapsed)) {
+    border-bottom: 1px solid var(--bordercolor) !important;
+    background-color: var(--maincolor) !important;
+    color: #fff !important;
+}
+
+.accordion :global(.accordion-button.collapsed:hover) {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.accordion :global(.accordion-button::after) {
+  filter: none;  
+}
+
+.accordion :global(.accordion-button:not(.collapsed))::after {
+  filter: brightness(0) invert(1);
+}
+
+.accordion :global(.accordion-body) {
+  padding: 0;
+  border-radius: 0 0 5px 5px;
+    overflow: hidden;
+}
+
+.accordion :global(.accordion-body a){
+    color: #fff;
+    background-color: #fff;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    font-size: 14px;
+    padding: 10px 10px 10px 15px;
+}
+
+.accordion :global(.accordion-body div:not(:last-child)){
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--bordercolor);
+    padding-bottom: 8px;
+}

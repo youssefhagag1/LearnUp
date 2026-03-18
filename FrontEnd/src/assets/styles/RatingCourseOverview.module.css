@@ -1,0 +1,72 @@
+.rate{
+    padding: 30px;
+    background-color: #fff;
+}
+
+.rate > div:first-child span:last-of-type{
+    font-size: 15px;
+    margin-bottom: 0;
+    display: block;
+    color: color-mix(in srgb, var(--inversecolor), transparent 30%);
+}
+
+.rate > div:last-child{
+     width: 75%;
+     position: relative;
+}
+.rate > div:last-child::before{
+       position: absolute;
+    content: "";
+    left: -12.5%;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 150px;
+    width: 1px;
+    background-color: #e6ebf5;
+}
+
+@media(max-width : 767px){
+    .rate > div:last-child{
+     width: 100%;
+}
+.rate > div:last-child::before{
+    content: none;
+}
+.rate > div:last-child{
+    border-top: 1px solid #e6ebf5;
+}
+}
+.star{
+    font-size: 14px;
+}
+.progress {
+    display: flex;
+    align-items: center;
+    gap: 10px ;
+    margin-top: 5px;
+}
+
+.progress span:first-child{
+    flex: 1;
+    background-color: var(--lightcolor);
+    height: 6px;
+    border-radius: 15px;
+    position: relative;
+}
+.progress span:first-child::after{
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    width: calc(var(--percent) * 1%);
+    height: 6px;
+    background-color: hsl(var(--hue), 100%,45%);
+    border-radius: 15px;
+}
+.progress span:last-child{
+background-color: var(--lightcolor);
+padding: 3px 8px;
+border-radius: 24px;
+font-size: 12px;
+color: color-mix(in srgb, var(--inversecolor), transparent 10%);
+}

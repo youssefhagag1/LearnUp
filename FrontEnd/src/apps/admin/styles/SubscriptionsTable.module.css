@@ -1,0 +1,50 @@
+.subscribtions{
+    overflow: auto;
+}
+.subscribtions::-webkit-scrollbar {
+  height: 12px;
+}
+
+.subscribtions::-webkit-scrollbar-track {
+  background: var(--bordercolor); 
+}
+
+.subscribtions::-webkit-scrollbar-thumb {
+  background-color: var(--mutedcolor); 
+}
+
+.subscribtions table tr:last-child{
+border-bottom: 1px solid var(--bordercolor);
+}
+.subscribtions table  img{
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+.subscribtions table  tr:first-of-type td{
+    font-weight: 600;
+}
+.subscribtions table tr td{
+    padding: 10px;
+    text-transform: capitalize;
+    text-align: center;
+    text-wrap: nowrap;
+    vertical-align: middle;
+}
+.subscribtions table tr td a{
+    color: #000 !important;
+}
+.subscribtions table tr:nth-child(odd){
+    background-color: var(--lightcolor);
+}
+.subscribtions table tr:first-child{
+    background-color: var(--graycolor);
+    color: #fff;
+}
+
+.subscribtions table tr:first-child {
+color: var(--darkcolor);
+}
+.subscribtions table tr td svg{
+    font-size: 24px;
+}

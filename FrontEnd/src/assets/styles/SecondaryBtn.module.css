@@ -1,0 +1,19 @@
+.secondaryBtn , .secondaryBtn:hover{
+    
+    border: 1px solid currentColor;
+}
+.secondaryBtn{
+    color: var(--inversecolor);
+    padding: 10px 24px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 4px 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--maintime) ease;
+}
+.secondaryBtn:hover {
+    background-color: var(--inversecolor);
+    color: #fff;
+}

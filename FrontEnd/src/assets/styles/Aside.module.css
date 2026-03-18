@@ -1,0 +1,71 @@
+.aside{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--lightcolor);
+    position: sticky;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    padding-bottom: 40px;
+}
+
+.aside div{
+    transition: var(--maintime);
+    width: 240px;
+}
+.aside div h5{
+    font-size: 16px;
+    font-family: var(--hadingfont);
+}
+.aside div.small{
+    width: 40px;
+    font-size: 20px;
+    margin: 15px;
+    
+}
+
+.aside a div img{
+width: 35px;
+}
+
+.aside div a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--navcolor);
+    padding: 10px;
+}
+
+.aside div.large a:not(:first-child){
+    margin: 0 10px;
+}
+.aside div.large a:first-child{
+    padding: 20px 15px;
+}
+.aside div.small a{
+    justify-content: center;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+.imgSkeleton{
+    width: 35px !important;
+    height: 35px;
+    border-radius: 50%;
+}
+
+
+.logout{
+    padding: 12px 0 12px 10px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 10px;
+    position: absolute;
+    bottom: 0;
+    text-transform: capitalize;
+    color: var(--redcolor);
+    background: color-mix(in srgb, var(--redcolor), transparent 85%);
+    border-color: color-mix(in srgb, var(--redcolor), transparent 85%);
+    width: 100%;
+}

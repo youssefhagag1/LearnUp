@@ -1,0 +1,152 @@
+ .videoWrapper{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media (max-width: 768px){
+     .videoWrapper{
+        width: 90%;
+    }
+}
+
+ .videoWrapper .closeButton{
+    border-bottom: 1px solid #ccc;
+    border-radius: 10px 10px 0 0;
+}
+
+.videoWrapper .closeButton span{
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    background-color: var(--darkcolor);
+    border-radius: 50%;
+}
+
+.videoWrapper .closeButton, 
+.controles{
+    width: inherit;
+    background-color: #fff;
+    padding: 10px;
+}
+
+.videoWrapper .closeButton span,
+.controles span{
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+video{
+    width: inherit;
+    max-height: 60vh;
+}
+
+.controles{
+    border-top: 1px solid #ccc;
+    margin-top: -1px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background-color: #eee;
+    color: var(--darkcolor);
+}
+
+.controles > span{
+    width: 40px;
+    height: 40px;
+    background-color: var(--darkcolor);
+    border-radius: 4px;
+}
+
+.speedContainer {
+    position: relative;
+}
+
+.speedIcon {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background-color: #fff;
+    border: 2px solid var(--darkcolor);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--darkcolor);
+    transition: all 0.3s ease;
+}
+
+.speedIcon:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.speedIconActive {
+    background-color: var(--darkcolor);
+    color: #fff;
+}
+
+.speedText {
+    min-width: 30px;
+    text-align: center;
+}
+
+.speedMenu {
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+    border: 2px solid var(--darkcolor);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    overflow: hidden;
+    min-width: 80px;
+    animation: slideUp 0.2s ease;
+    background-color: #fff;
+}
+@media(max-width : 540px){
+    .speedMenu{
+        bottom: -260px;
+    }
+}
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.speedOption {
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--darkcolor);
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #eee;
+}
+
+.speedOption:last-child {
+    border-bottom: none;
+}
+
+.speedOption:hover {
+    background-color: #f5f5f5;
+}
+
+.speedOptionActive {
+    background-color: var(--darkcolor);
+    color: #fff;
+}
+
+.speedOptionActive:hover {
+    background-color: var(--darkcolor);
+}

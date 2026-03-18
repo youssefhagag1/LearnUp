@@ -1,0 +1,61 @@
+.chapter{
+    padding: 30px 10px;
+}
+.deleteChapter{
+    background-color: var(--redcolor);
+    padding: 30px;
+    min-height: 245px;
+    border-radius: 4px;
+    color: white;
+   
+}
+.deleteChapter span{
+    font-size: 18px;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.deleteChapter ul{
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+.deleteChapter button{
+    background-color: white;
+    color: var(--redcolor);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    width: 100%;
+    transition: var(--maintime);
+    border: 1px solid transparent;
+}
+.deleteChapter button:hover{
+    background-color: var(--redcolor);
+    color: white;
+    border: 1px solid white;
+}
+
+.nav{
+    margin: 30px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.nav a{
+        padding: .8rem 1.5rem;
+        background-color: var(--graycolor);
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        text-transform: capitalize;
+        border-radius: .25rem;
+        margin-right: .5rem;
+        width: 190px;
+        text-align: center;
+}

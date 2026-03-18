@@ -1,0 +1,18 @@
+.add{
+    background-color: var(--maincolor);
+    padding: 10px 30px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.add svg{
+    color: #fff;
+    font-size: 18px;
+}
+.add a{
+    color: #fff;
+    border: none;
+    background-color: transparent;
+    text-decoration: none;
+}

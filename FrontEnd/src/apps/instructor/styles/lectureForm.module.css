@@ -1,0 +1,70 @@
+.lectureForm{
+    padding: 20px 30px;
+    background-color: var(--graycolor);
+    border-radius: 5px;
+    border: 1px solid var(--bordercolor);
+}
+.lectureForm h3{
+margin-bottom: 25px;
+}
+.lectureForm form > div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.lectureForm form > div>*{
+    width: 100%;
+    flex : 1 1 250px;
+}
+.lectureForm label{
+    margin-bottom: 5px;
+    font-weight: 500;
+    display: block;
+}
+.lectureForm input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid var(--bordercolor);
+    font-size: 16px;
+    width: 100%;
+}
+.lectureForm input:focus{
+    outline: none;
+}
+
+.lectureForm form div div button{
+    width: auto;
+    background-color: var(--maincolor);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius:4px;
+}
+
+.videoName{
+    font-size: 15px;
+    text-transform: capitalize;
+}
+
+.lectureForm .submitBtn{
+    background-color: var(--maincolor);
+    color: white;
+    border: none;
+    height: 40px;
+    width: 250px;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    font-weight: 500;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    margin-top: 40px;
+    transition: var(--maintime);
+}
+.lectureForm .submitBtn:hover{
+    background-color: var(--backupcolor);
+}

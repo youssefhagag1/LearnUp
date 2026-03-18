@@ -1,0 +1,96 @@
+.earnings{
+    overflow: auto;
+}
+.earnings::-webkit-scrollbar {
+  height: 12px;
+}
+
+.earnings::-webkit-scrollbar-track {
+  background: var(--bordercolor); 
+}
+
+.earnings::-webkit-scrollbar-thumb {
+  background-color: var(--mutedcolor); 
+}
+
+.earnings table tr:last-child{
+border-bottom: 1px solid var(--bordercolor);
+}
+.earnings table  img{
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+.earnings table  tr:first-of-type td{
+    font-weight: 600;
+}
+.earnings table tr td{
+    padding: 10px;
+    text-transform: capitalize;
+    text-align: center;
+    text-wrap: nowrap;
+    vertical-align: middle;
+}
+
+.earnings table tr td a{
+    color: #000 !important;
+}
+.earnings table tr:nth-child(odd){
+    background-color: var(--lightcolor);
+}
+.earnings table tr:first-child{
+    background-color: var(--graycolor);
+    color: #fff;
+}
+
+.earnings table tr:first-child {
+color: var(--darkcolor);
+}
+.earnings table tr td svg{
+    font-size: 24px;
+}
+
+.searchInput {
+    width: 280px;
+    max-width: 100%;
+    padding: 10px 14px;
+    border: 1px solid var(--bordercolor);
+    border-radius: 10px;
+    background-color: #fff;
+    color: var(--darkcolor);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchInput::placeholder {
+    color: var(--mutedcolor);
+}
+
+.searchInput:focus {
+    border-color: var(--maincolor);
+    box-shadow: 0 0 0 3px rgba(50, 130, 246, 0.15);
+}
+
+@media (max-width: 576px) {
+    .searchInput {
+        width: 100%;
+    }
+}
+
+.pagenation button{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--bordercolor);
+    color: var(--maincolor);
+}
+
+.pagenation button.active{
+    background-color: var(--maincolor);
+    border-color: var(--maincolor);
+    color: #fff;
+}
