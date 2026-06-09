@@ -12,7 +12,7 @@ import CourseCardStyles from "../styles/CourseCard.module.css";
 function CourseCard({ course , avatar }) {
   return (
     <Card className={CourseCardStyles.courseCard}>
-      <Card.Img variant='top' src={course.introduction?.poster} />
+      <Card.Img variant='top' src={course.introduction?.poster} className={CourseCardStyles.courseImage}/>
       <Card.Body className={`${CourseCardStyles.courseBody} px-0`}>
         <div className='px-3'>
           <p className='text-capitalize mb-0'>{course.title}</p>

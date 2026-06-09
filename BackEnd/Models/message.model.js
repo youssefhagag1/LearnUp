@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const messageSchema = mongoose.Schema({
     chatId : {
         type : mongoose.Schema.Types.ObjectId,
-        ref : "Conversation"
+        ref : "Chat",
     },
     sender : {
         type : mongoose.Schema.Types.ObjectId,

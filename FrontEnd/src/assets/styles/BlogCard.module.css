@@ -2,6 +2,11 @@
     color: var(--bodycolor);
     font-size: 14px;
 }
+.blogImage{
+    height: 160px;
+    width: 100%;
+    object-fit: cover;
+}
 .title {
     color: var(--inversecolor);
     font-weight: 600;

@@ -18,7 +18,7 @@ function BlogCard({blog , profile , handleRemoveBlog , setUpdate}){
       <Link to={pathname.includes("instructor") ? `${blog.id}` : `/blogs/${blog.id}`} className="text-decoration-none">
       <Card className="border-0 shadow-sm">
       <div className="position-relative overflow-hidden">
-        <Image src={blog.url} fluid className="rounded-top "/>
+        <Image src={blog.url} className={styles.blogImage}/>
        {profile && (
                       <span
                         className="position-absolute top-0 end-0 z-3 text-white p-2"

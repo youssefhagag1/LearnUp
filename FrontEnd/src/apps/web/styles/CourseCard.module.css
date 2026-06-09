@@ -1,7 +1,11 @@
 .courseCard{
     cursor: pointer;
 }
-
+.courseImage{
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
 .courseBody p{
     color: var(--inversecolor);
     transition: var(--maintime);

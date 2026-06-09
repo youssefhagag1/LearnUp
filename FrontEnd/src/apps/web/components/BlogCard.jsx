@@ -7,7 +7,7 @@ function BlogCard({blog}) {
   return (
      <Link to={`/blogs/${blog.id}`} className='text-decoration-none'>
         <Card className={`border-0 shadow-sm ${BlogCardStyle.blogCard}`}>
-        <Card.Img variant="top" src={blog.url} />
+        <Card.Img variant="top" src={blog.url} className={BlogCardStyle.blogImage} />
         <Card.Body>
           <span className={BlogCardStyle.tutorial}>Tutorials</span>
           <Card.Title className={`text-capitalize ${BlogCardStyle.title}`}>{blog.title}</Card.Title>

@@ -22,6 +22,11 @@
 .title:hover{
     color: var(--maincolor) !important;
 }
+.blogImage{
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
 .desc{
     font-size: 15px !important;
 }
@@ -39,4 +44,5 @@
         text-transform: capitalize;
         color: color-mix(in srgb, #00305c, transparent 40%);
     }
+
 }
